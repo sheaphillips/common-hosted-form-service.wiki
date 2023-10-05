@@ -6,15 +6,11 @@
 [Common Hosted Form Service (CHEFS)](https://submit.digital.gov.bc.ca/app/) is a web-based application for creating web forms and managing collected data
 
 ??? "Getting started and support"
-  
-  To start creating forms, you can [watch a series of short videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirsQAShw45PZeU1CkU88Q53) on how to build your first form, or follow our [Quick start guide](Quick-Start-Guide). For more advanced questions CHEFS, please review our:
+To start creating forms, you can [watch a series of short videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirsQAShw45PZeU1CkU88Q53) on how to build your first form, or follow our [Quick start guide](Quick-Start-Guide). For more advanced questions CHEFS, please review our:
 
 * [Creating forms](Creating-forms) - learn about some of the different features in CHEFS
 * [Training Video](https://www.youtube.com/watch?v=Wf432lBjcTA) - Watch an hour-long tutorial on how to use CHEFS. Note: We have updated CHEFS since May 2021. Follow our [Product road map](Product-roadmap) to stay up-to-date on all feature updates.
 * If you want to host your own version of CHEFS, please follow our [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md)
-
-
-
 
 <details>
   <summary><strong>Cost</strong></summary>
