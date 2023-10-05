@@ -12,7 +12,7 @@
 * [Creating forms](Creating-forms) - learn about some of the different features in CHEFS
 * [Training Video](https://www.youtube.com/watch?v=Wf432lBjcTA) - Watch an hour-long tutorial on how to use CHEFS. Note: We have updated CHEFS since May 2021. Follow our [Product road map](Product-roadmap) to stay up-to-date on all feature updates.
 * If you want to host your own version of CHEFS, please follow our [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md)
-</details>
+
 
 
 
